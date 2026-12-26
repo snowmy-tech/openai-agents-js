@@ -86,7 +86,7 @@
     "@openai/agents-core": "workspace:*",
     "@types/ws": "^8.18.1",
     "debug": "^4.4.3",
-    "ws": "^8.21.3"
+    "ws": "^8.23.0"
   },
   "keywords": [
     "openai",
@@ -100,7 +100,7 @@
   },
   "devDependencies": {
     "@types/debug": "^4.1.13",
-    "vite": "^6.4.3",
+    "vite": "^6.4.6",
     "zod": "^4.2.0"
   },
   "files": [
